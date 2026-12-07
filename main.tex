@@ -1,0 +1,26 @@
+\documentclass[pdflatex,sn-basic]{sn-jnl}
+\usepackage{amsmath,amssymb}
+\usepackage{lmodern,embedfile}
+\hypersetup{pdftitle={What Must an Instrument Remember? Exact Historical Inference from a Finite Record},pdfauthor={Scott Allen Cave}}
+\theoremstyle{thmstyleone}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\PP}{\mathsf P}
+\begin{document}
+\embedfile{check.py}
+\embedfile{TransportColour.lean}
+\embedfile{RecorderComplexity.lean}
+\title{What Must an Instrument Remember? Exact Historical Inference from a Finite Record}
+\author{\fnm{Scott Allen} \sur{Cave}}
+\affil{Matsqui Territory --- Abbotsford, British Columbia, Canada\\
+\href{mailto:Scott@rook.ca}{Scott@rook.ca}\\
+\href{https://orcid.org/0009-0000-0888-4232}{ORCID 0009-0000-0888-4232}}
+\abstract{\input{abstract.tex}}
+\keywords{Historical inference, Underdetermination, Instrument design, Observational equivalence, Zero-error coding}
+\maketitle
+\input{body.tex}
+\bibliography{refs}
+\end{document}

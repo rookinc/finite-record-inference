@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\ifdefined\pdftrailerid\pdftrailerid{}\fi
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1.06in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype,embedfile}
+\urlstyle{same}
+\hypersetup{pdftitle={What Must an Instrument Remember? Exact Historical Inference from a Finite Record},pdfauthor={Scott Allen Cave}}
+\setlength{\emergencystretch}{2em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\im}{\operatorname{im}}
+\newcommand{\NP}{\mathsf{NP}}
+\newcommand{\PP}{\mathsf P}
+\title{\textbf{What Must an Instrument Remember?\\[0.25em]\large Exact Historical Inference from a Finite Record}}
+\author{Scott Allen Cave\\[0.35em]
+Center of Recursive Inquiry (CoRI)\\
+\small An imprint of Rook Services Inc.\\
+\small Matsqui Territory --- Abbotsford, British Columbia, Canada\\[0.3em]
+\small \href{mailto:Scott@rook.ca}{Scott@rook.ca}\\
+\small ORCID: \href{https://orcid.org/0009-0000-0888-4232}{0009-0000-0888-4232}}
+\date{December 7, 2026\\[0.35em]
+\small CoRI Research Series --- Working Paper}
+\begin{document}
+\embedfile{check.py}
+\embedfile{TransportColour.lean}
+\embedfile{RecorderComplexity.lean}
+\maketitle
+\begin{center}
+\small Published by the Center of Recursive Inquiry (CoRI), an imprint of Rook Services Inc.\\
+\small Copyright \textcopyright\ 2026 Rook Services Inc. All rights reserved.
+\end{center}
+\vspace{0.6em}
+\begin{abstract}
+\input{abstract.tex}
+\end{abstract}
+\noindent\textbf{Keywords} Historical inference, underdetermination, instrument design, observational equivalence, zero-error coding.
+\clearpage
+\pdfbookmark[1]{Contents}{guide}
+\begingroup
+\small
+\setlength{\parskip}{0pt}
+\setlength{\baselineskip}{11.25pt}
+\tableofcontents
+\endgroup
+\clearpage
+\input{body.tex}
+\bibliographystyle{apalike}
+\bibliography{refs}
+\end{document}
