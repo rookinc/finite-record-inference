@@ -5,7 +5,7 @@ Scott Allen Cave · Matsqui Territory — Abbotsford, British Columbia, Canada
 
 A clock stops and a reader learns its final position and a label about where it began. How much memory must the clock carry to identify its start at every possible stopping time? The paper gives the exact capacity for finite deterministic motion and studies the cost of designing a recorder.
 
-[Journal PDF](dist/historical-inference.pdf) · [CoRI edition](dist/house-edition.pdf) · [Online Resource 1](dist/ESM_1.zip)
+[Journal PDF](dist/historical-inference.pdf) · [Editable manuscript](dist/manuscript-source.zip) · [Online Resource 1](dist/ESM_1.zip)
 
 ## Reproduce the results
 
@@ -21,8 +21,6 @@ The Python enumeration covers 216 cases and finds 43 strict improvements. Lean c
     make archives
     (cd dist && sha256sum -c SHA256SUMS)
 
-Generated PDFs and ZIPs go to `build/`. The journal uses `main.tex` and the CoRI edition uses `house.tex`, with shared text and bibliography. The journal class and BibTeX style are bundled with their original notices. Install TeX Live with pdfLaTeX, BibTeX, standard LaTeX packages, latex-extra, recommended fonts and Latin Modern. Overleaf can also compile either source ZIP.
+The build writes the PDF and archives to `build/`. The editable manuscript ZIP includes `main.tex`, the journal class and the BibTeX style. Import that ZIP into Overleaf, or compile locally with TeX Live, pdfLaTeX, BibTeX, latex-extra, recommended fonts and Latin Modern.
 
 On Termux, Git, GitHub CLI, Python and Make can be installed with `pkg install git gh python make`. With your native Lean 4.16.0 on PATH, the proofs can be checked directly on the phone. A TeX installation is only needed to regenerate PDFs.
-
-The journal manuscript and supplement originate from the rehearsed submission archive in rookinc/thalion at commit bcc45d1e01a171086f23419c10f9ff69b50f9dac. The house edition uses the same text with the CoRI front matter. This repository builds independently of Thalion.
